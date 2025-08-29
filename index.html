@@ -47,13 +47,11 @@
     <h1 class="text-3xl md:text-4xl font-bold">Emergency Service Directory</h1>
     <p class="mt-2">Government Emergency Services at Your Fingertip – A Project by Govt. of Bangladesh</p>
   </section>
-  <!-- Main Section -->
+  
   <main class="py-8 px-4 md:px-10">
     <section class="grid grid-cols-12 gap-6">
-<!-- Card Section -->
 <section id="product-box" class="col-span-12 lg:col-span-8 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
 
-  <!-- 1. National Emergency -->
   <div class="bg-white rounded-lg shadow p-4 card">
     <div class="flex justify-between">
       <img src="assets/emergency.png" class="w-8" alt="">
@@ -70,8 +68,6 @@
       <button class="call-btn btn bg-green-700 text-white"><i class="fa-solid fa-phone"></i> Call</button>
     </div>
   </div>
-
-  <!-- 2. Police -->
   <div class="bg-white rounded-lg shadow p-4 card">
     <div class="flex justify-between">
       <img src="assets/police.png" class="w-8" alt="">
@@ -89,7 +85,7 @@
     </div>
   </div>
 
-  <!-- 3. Fire Service -->
+  
   <div class="bg-white rounded-lg shadow p-4 card">
     <div class="flex justify-between">
       <img src="assets/fire-service.png" class="w-8" alt="">
@@ -106,8 +102,6 @@
       <button class="call-btn btn bg-green-700 text-white"><i class="fa-solid fa-phone"></i> Call</button>
     </div>
   </div>
-
-  <!-- 4. Ambulance -->
   <div class="bg-white rounded-lg shadow p-4 card">
     <div class="flex justify-between">
       <img src="assets/ambulance.png" class="w-8" alt="">
@@ -125,10 +119,9 @@
     </div>
   </div>
 
-  <!-- 5. Women & Child -->
   <div class="bg-white rounded-lg shadow p-4 card">
     <div class="flex justify-between">
-      <img src="assets/women.png" class="w-8" alt="">
+      <img src="assets/emergency.png" class="w-8" alt="">
       <div class="life cursor-pointer"><i class="fa-regular fa-heart text-xl"></i></div>
     </div>
     <div class="copy-info mt-2">
@@ -143,10 +136,9 @@
     </div>
   </div>
 
-  <!-- 6. Anti-Corruption -->
   <div class="bg-white rounded-lg shadow p-4 card">
     <div class="flex justify-between">
-      <img src="assets/anti-corruption.png" class="w-8" alt="">
+      <img src="assets/emergency.png" class="w-8" alt="">
       <div class="life cursor-pointer"><i class="fa-regular fa-heart text-xl"></i></div>
     </div>
     <div class="copy-info mt-2">
@@ -161,10 +153,9 @@
     </div>
   </div>
 
-  <!-- 7. Electricity -->
   <div class="bg-white rounded-lg shadow p-4 card">
     <div class="flex justify-between">
-      <img src="assets/electricity.png" class="w-8" alt="">
+      <img src="assets/emergency.png" class="w-8" alt="">
       <div class="life cursor-pointer"><i class="fa-regular fa-heart text-xl"></i></div>
     </div>
     <div class="copy-info mt-2">
@@ -179,7 +170,6 @@
     </div>
   </div>
 
-  <!-- 8. Brac -->
   <div class="bg-white rounded-lg shadow p-4 card">
     <div class="flex justify-between">
       <img src="assets/brac.png" class="w-8" alt="">
@@ -197,10 +187,9 @@
     </div>
   </div>
 
-  <!-- 9. Bangladesh Railway -->
   <div class="bg-white rounded-lg shadow p-4 card">
     <div class="flex justify-between">
-      <img src="assets/railway.png" class="w-8" alt="">
+      <img src="assets/emergency.png" class="w-8" alt="">
       <div class="life cursor-pointer"><i class="fa-regular fa-heart text-xl"></i></div>
     </div>
     <div class="copy-info mt-2">
@@ -215,5 +204,18 @@
     </div>
   </div>
 </section>
+      <aside id="cart-box" class="bg-white col-span-12 lg:col-span-4 p-6 rounded-lg shadow">
+        <div class="flex justify-between items-center mb-3">
+          <h1 class="text-xl font-bold"><i class="fa-solid fa-clock"></i> Call History</h1>
+          <button id="button-clear" class="btn bg-green-700 text-white">Clear</button>
+        </div>
+        <div id="call-history" class="space-y-2"></div>
+      </aside>
 
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
 
